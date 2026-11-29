@@ -35,7 +35,7 @@ Testing requires Windows, usbipd-win, a running WSL2 distribution, and a USB sec
 
 | Image | Caption |
 | --- | --- |
-| [Keypivo](images/keypivo.png) | Switch your security key between Windows and WSL2 from the tray. |
+| [Keypivo](images/keypivo.webp) | Switch your security key between Windows and WSL2 from the tray. |
 
 ## Privacy and support
 

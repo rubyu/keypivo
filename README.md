@@ -4,7 +4,7 @@ Switch a USB security key between Windows and WSL2 from your system tray.
 
 Get Keypivo from the [Microsoft Store](https://apps.microsoft.com/detail/9P9S5NCN2DQ4).
 
-![Keypivo tray menu](docs/images/keypivo.png)
+![Keypivo tray menu](docs/images/keypivo.webp)
 
 ## Getting started
 
